@@ -1,0 +1,2035 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo de Cultivo Legal de Cannabis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-green: #2d5016;
+            --light-green: #4a7c2c;
+            --bg-light: #f4f7f4;
+            --text-dark: #1a1a1a;
+            --warning-yellow: #ffc107;
+            --danger-red: #dc3545;
+            --info-blue: #17a2b8;
+            --success-green: #28a745;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        nav li {
+            margin: 0.5rem 1rem;
+        }
+
+        nav a {
+            color: var(--primary-green);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--light-green);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Sections */
+        section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        section h2 {
+            color: var(--primary-green);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--light-green);
+        }
+
+        section h3 {
+            color: var(--light-green);
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        section h4 {
+            color: var(--text-dark);
+            font-size: 1.2rem;
+            margin: 1rem 0 0.5rem 0;
+        }
+
+        /* Alert Boxes */
+        .alert {
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+            border-left: 4px solid;
+        }
+
+        .alert-warning {
+            background-color: #fff3cd;
+            border-color: var(--warning-yellow);
+            color: #856404;
+        }
+
+        .alert-danger {
+            background-color: #f8d7da;
+            border-color: var(--danger-red);
+            color: #721c24;
+        }
+
+        .alert-info {
+            background-color: #d1ecf1;
+            border-color: var(--info-blue);
+            color: #0c5460;
+        }
+
+        .alert-success {
+            background-color: #d4edda;
+            border-color: var(--success-green);
+            color: #155724;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: var(--primary-green);
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: var(--bg-light);
+        }
+
+        /* Lists */
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.5rem 0;
+        }
+
+        /* Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .card {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h4 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Difficulty Badges */
+        .difficulty {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin: 0.25rem;
+        }
+
+        .difficulty-easy {
+            background-color: var(--success-green);
+            color: white;
+        }
+
+        .difficulty-medium {
+            background-color: var(--warning-yellow);
+            color: #333;
+        }
+
+        .difficulty-hard {
+            background-color: var(--danger-red);
+            color: white;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline-item {
+            padding: 1rem 2rem;
+            margin: 1rem 0;
+            border-left: 4px solid var(--light-green);
+            background: var(--bg-light);
+            border-radius: 4px;
+        }
+
+        .timeline-item h4 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Collapsible sections */
+        .collapsible {
+            background-color: var(--primary-green);
+            color: white;
+            cursor: pointer;
+            padding: 1rem;
+            width: 100%;
+            border: none;
+            text-align: left;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            margin: 0.5rem 0;
+            transition: background-color 0.3s;
+        }
+
+        .collapsible:hover {
+            background-color: var(--light-green);
+        }
+
+        .collapsible:after {
+            content: '+';
+            float: right;
+            font-size: 1.5rem;
+        }
+
+        .collapsible.active:after {
+            content: '−';
+        }
+
+        .content-collapsible {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background-color: white;
+            padding: 0 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-green);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            section {
+                padding: 1.5rem;
+            }
+
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            nav, footer {
+                display: none;
+            }
+
+            section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+
+        .highlight {
+            background-color: #ffeb3b;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+        }
+
+        strong {
+            color: var(--primary-green);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌿 Guia Completo de Cultivo Legal de Cannabis</h1>
+        <p>Informações detalhadas para cultivadores responsáveis e legalizados</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#introducao">Introdução</a></li>
+            <li><a href="#legal">Marco Legal</a></li>
+            <li><a href="#primeiros-passos">Primeiros Passos</a></li>
+            <li><a href="#fundamentos">Fundamentos</a></li>
+            <li><a href="#estagios">Estágios de Crescimento</a></li>
+            <li><a href="#problemas">Problemas Comuns</a></li>
+            <li><a href="#colheita">Colheita & Cura</a></li>
+            <li><a href="#glossario">Glossário</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Introdução -->
+        <section id="introducao">
+            <h2>📖 Introdução</h2>
+
+            <div class="alert alert-warning">
+                <strong>⚠️ Aviso Legal:</strong> Este guia destina-se exclusivamente a pessoas que cultivam cannabis de forma legal em suas jurisdições. Sempre verifique e cumpra todas as leis locais, estaduais e federais antes de iniciar qualquer cultivo.
+            </div>
+
+            <h3>Bem-vindo ao Guia</h3>
+            <p>Este guia completo foi desenvolvido para ajudar cultivadores legais a produzir cannabis de alta qualidade de forma responsável e segura. Seja você um iniciante ou cultivador experiente, encontrará informações valiosas sobre:</p>
+
+            <ul>
+                <li>Requisitos legais e conformidade regulatória</li>
+                <li>Fundamentos de cultivo (luz, água, nutrientes, ambiente)</li>
+                <li>Seleção de genéticas e strains</li>
+                <li>Técnicas avançadas de cultivo</li>
+                <li>Solução de problemas (pragas, doenças, deficiências)</li>
+                <li>Colheita, secagem e cura adequadas</li>
+            </ul>
+
+            <h3>Como Usar Este Guia</h3>
+            <p>O guia está organizado em seções progressivas, começando com aspectos legais e fundamentos básicos, avançando para técnicas mais complexas. Use o menu de navegação para pular entre seções conforme necessário.</p>
+
+            <div class="alert alert-info">
+                <strong>💡 Dica:</strong> Iniciantes devem ler o guia sequencialmente para construir uma base sólida de conhecimento. Cultivadores experientes podem usar como referência rápida.
+            </div>
+
+            <h3>Cronograma Geral</h3>
+            <p>Um cultivo completo, da semente à cura, geralmente leva:</p>
+            <ul>
+                <li><strong>Plantas Autoflowering:</strong> 2-3 meses (8-12 semanas)</li>
+                <li><strong>Plantas Fotoperiódicas:</strong> 3-6 meses (12-24 semanas)</li>
+            </ul>
+        </section>
+
+        <!-- Marco Legal -->
+        <section id="legal">
+            <h2>⚖️ Marco Legal</h2>
+
+            <div class="alert alert-danger">
+                <strong>🚨 EXTREMAMENTE IMPORTANTE:</strong> As leis sobre cannabis variam drasticamente entre países, estados e municípios. Este guia fornece princípios gerais, mas você DEVE verificar as leis específicas da sua localização antes de cultivar.
+            </div>
+
+            <h3>Princípios Gerais de Legalidade</h3>
+
+            <h4>Verificação de Jurisdição</h4>
+            <p>Antes de cultivar, você deve verificar:</p>
+            <ul>
+                <li><strong>Leis Federais:</strong> Cannabis é legal no seu país?</li>
+                <li><strong>Leis Estaduais/Provinciais:</strong> Seu estado permite cultivo pessoal?</li>
+                <li><strong>Leis Municipais:</strong> Sua cidade tem regulamentos adicionais?</li>
+                <li><strong>Regras de Condomínio:</strong> Seu contrato de locação ou HOA permite?</li>
+            </ul>
+
+            <h4>Limites Comuns de Plantas</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo de Autorização</th>
+                        <th>Limite Típico de Plantas</th>
+                        <th>Observações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Uso Recreativo</td>
+                        <td>4-6 plantas</td>
+                        <td>Por residência ou por adulto</td>
+                    </tr>
+                    <tr>
+                        <td>Uso Medicinal</td>
+                        <td>6-12 plantas</td>
+                        <td>Requer prescrição médica</td>
+                    </tr>
+                    <tr>
+                        <td>Cultivo Terapêutico (Brasil - ANVISA)</td>
+                        <td>Varia</td>
+                        <td>Autorização individual necessária</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Requisitos de Registro</h4>
+            <p>Muitas jurisdições exigem:</p>
+            <ul>
+                <li>Licença de cultivo ou registro</li>
+                <li>Prescrição médica (para uso terapêutico)</li>
+                <li>Comprovante de idade (18-21 anos, dependendo da região)</li>
+                <li>Documentação de origem das sementes/clones</li>
+            </ul>
+
+            <h3>Contexto Legal Brasileiro</h3>
+
+            <div class="alert alert-warning">
+                <strong>📋 Regulação ANVISA (RDC 327/2019):</strong> No Brasil, o cultivo de cannabis para fins medicinais requer autorização sanitária individual da ANVISA. O processo envolve documentação médica e justificativa terapêutica.
+            </div>
+
+            <h4>Documentação Necessária no Brasil</h4>
+            <ul>
+                <li>Prescrição médica válida</li>
+                <li>Relatório médico detalhando a condição e necessidade terapêutica</li>
+                <li>Autorização sanitária da ANVISA</li>
+                <li>Documentos pessoais (RG, CPF, comprovante de residência)</li>
+            </ul>
+
+            <h4>Precedentes Jurídicos Importantes</h4>
+            <ul>
+                <li><strong>HC 143.641/SP:</strong> Decisão histórica do STJ reconhecendo o direito ao cultivo para fins terapêuticos</li>
+                <li>Habeas corpus preventivos têm sido concedidos em diversos estados</li>
+                <li>Associações de pacientes oferecem suporte jurídico</li>
+            </ul>
+
+            <h3>Restrições Comuns</h3>
+            <ul>
+                <li><strong>Distância de Escolas:</strong> Muitas jurisdições proíbem cultivo próximo a escolas</li>
+                <li><strong>Visibilidade Pública:</strong> Plantas não devem ser visíveis de áreas públicas</li>
+                <li><strong>Proibição de Venda:</strong> Cultivo pessoal tipicamente não permite venda comercial</li>
+                <li><strong>Limites de Posse:</strong> Quantidade máxima de cannabis seca permitida</li>
+                <li><strong>Compartilhamento:</strong> Leis sobre doação/compartilhamento variam</li>
+            </ul>
+
+            <h3>Proteção Legal</h3>
+            <p>Para cultivadores autorizados:</p>
+            <ul>
+                <li>Mantenha toda documentação acessível e atualizada</li>
+                <li>Guarde recibos de compra de equipamentos e sementes</li>
+                <li>Documente seu uso terapêutico (se aplicável)</li>
+                <li>Consulte um advogado especializado em direito canábico</li>
+                <li>Considere habeas corpus preventivo (Brasil)</li>
+                <li>Conheça seus direitos se abordado por autoridades</li>
+            </ul>
+
+            <div class="alert alert-info">
+                <strong>📞 Recursos Legais:</strong>
+                <ul style="margin-top: 0.5rem;">
+                    <li><strong>ANVISA:</strong> <a href="https://www.gov.br/anvisa" target="_blank">www.gov.br/anvisa</a></li>
+                    <li><strong>Associações de Pacientes:</strong> AMA-ME, CANNAB, Cultive</li>
+                    <li><strong>Defensoria Pública:</strong> Atendimento gratuito para questões legais</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Primeiros Passos -->
+        <section id="primeiros-passos">
+            <h2>🌱 Primeiros Passos</h2>
+
+            <h3>Indoor vs Outdoor vs Estufa</h3>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>🏠 Indoor (Interior)</h4>
+                    <p><strong>Vantagens:</strong></p>
+                    <ul>
+                        <li>Controle total do ambiente</li>
+                        <li>Cultivo ano inteiro</li>
+                        <li>Maior privacidade</li>
+                        <li>Proteção contra pragas</li>
+                    </ul>
+                    <p><strong>Desvantagens:</strong></p>
+                    <ul>
+                        <li>Custo inicial alto (R$ 1.500-5.000+)</li>
+                        <li>Conta de luz elevada</li>
+                        <li>Requer espaço dedicado</li>
+                    </ul>
+                    <span class="difficulty difficulty-medium">Dificuldade: Média</span>
+                </div>
+
+                <div class="card">
+                    <h4>☀️ Outdoor (Exterior)</h4>
+                    <p><strong>Vantagens:</strong></p>
+                    <ul>
+                        <li>Custo baixo (luz solar grátis)</li>
+                        <li>Plantas maiores</li>
+                        <li>Colheitas abundantes</li>
+                        <li>Mais natural/orgânico</li>
+                    </ul>
+                    <p><strong>Desvantagens:</strong></p>
+                    <ul>
+                        <li>Dependente do clima</li>
+                        <li>Uma colheita por ano (fotoperiódicas)</li>
+                        <li>Vulnerável a pragas</li>
+                        <li>Menos privacidade</li>
+                    </ul>
+                    <span class="difficulty difficulty-easy">Dificuldade: Fácil</span>
+                </div>
+
+                <div class="card">
+                    <h4>🏡 Estufa (Greenhouse)</h4>
+                    <p><strong>Vantagens:</strong></p>
+                    <ul>
+                        <li>Combina benefícios de indoor/outdoor</li>
+                        <li>Luz solar + controle de clima</li>
+                        <li>Temporada estendida</li>
+                        <li>Proteção contra intempéries</li>
+                    </ul>
+                    <p><strong>Desvantagens:</strong></p>
+                    <ul>
+                        <li>Custo moderado de construção</li>
+                        <li>Requer espaço externo</li>
+                        <li>Controle de temperatura desafiador</li>
+                    </ul>
+                    <span class="difficulty difficulty-medium">Dificuldade: Média</span>
+                </div>
+            </div>
+
+            <h3>Planejamento de Orçamento</h3>
+
+            <h4>Setup Iniciante (R$ 500-1.500)</h4>
+            <ul>
+                <li>Luminária LED básica (100-150W): R$ 200-400</li>
+                <li>Grow tent pequeno (60x60x140cm): R$ 150-300</li>
+                <li>Ventilador clip: R$ 30-50</li>
+                <li>Vasos de tecido (3-5 galões): R$ 20-40</li>
+                <li>Substrato e nutrientes: R$ 100-200</li>
+                <li>Sementes: R$ 50-150 (3-5 sementes)</li>
+                <li>Medidor de pH: R$ 30-80</li>
+                <li>Timer: R$ 20-40</li>
+            </ul>
+
+            <h4>Setup Intermediário (R$ 1.500-5.000)</h4>
+            <ul>
+                <li>Luminária LED quantum board (240-320W): R$ 800-1.500</li>
+                <li>Grow tent médio (100x100x200cm): R$ 300-600</li>
+                <li>Sistema de ventilação + filtro de carvão: R$ 300-800</li>
+                <li>Ventiladores (circulação + exaustão): R$ 150-300</li>
+                <li>Controlador de temperatura/umidade: R$ 100-250</li>
+                <li>Linha completa de nutrientes: R$ 200-400</li>
+                <li>Medidores pH/EC digitais: R$ 150-300</li>
+                <li>Sementes premium: R$ 200-400</li>
+            </ul>
+
+            <h4>Setup Avançado (R$ 5.000+)</h4>
+            <ul>
+                <li>Múltiplas luzes LED de alta potência: R$ 2.000-4.000</li>
+                <li>Grow room ou tent grande: R$ 800-1.500</li>
+                <li>Sistema de controle climático automatizado: R$ 500-1.200</li>
+                <li>Sistema hidropônico DWC/RDWC: R$ 600-1.500</li>
+                <li>Filtro de carvão profissional: R$ 300-700</li>
+                <li>Enriquecimento de CO2: R$ 400-1.000</li>
+                <li>Linha premium de nutrientes + suplementos: R$ 400-800</li>
+            </ul>
+
+            <div class="alert alert-success">
+                <strong>💰 Dica de Economia:</strong> Comece pequeno e invista gradualmente. Muitos cultivadores iniciantes gastam demais no primeiro cultivo. Um setup básico bem executado produz resultados excelentes.
+            </div>
+
+            <h3>Equipamentos Essenciais</h3>
+
+            <h4>Iluminação</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo de Luz</th>
+                        <th>Eficiência</th>
+                        <th>Custo</th>
+                        <th>Melhor Para</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>LED (Quantum Board)</strong></td>
+                        <td>Muito Alta</td>
+                        <td>Alto</td>
+                        <td>Todos os estágios, eficiência energética</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HPS (High Pressure Sodium)</strong></td>
+                        <td>Média</td>
+                        <td>Médio</td>
+                        <td>Floração (espectro amarelo)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MH (Metal Halide)</strong></td>
+                        <td>Média</td>
+                        <td>Médio</td>
+                        <td>Vegetativo (espectro azul)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CFL (Fluorescente)</strong></td>
+                        <td>Baixa</td>
+                        <td>Baixo</td>
+                        <td>Mudas, mães, cultivos pequenos</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Regra Geral:</strong> 30-50W LED por pé quadrado (300-500W/m²) para floração ideal</p>
+
+            <h4>Ventilação</h4>
+            <ul>
+                <li><strong>Exaustor:</strong> Calcula CFM (pés cúbicos por minuto) baseado no volume do espaço. Troca de ar completa a cada 1-3 minutos</li>
+                <li><strong>Filtro de Carvão:</strong> Elimina odor (essencial para privacidade)</li>
+                <li><strong>Ventiladores Oscilantes:</strong> 2-3 para circulação, fortalecem caules</li>
+                <li><strong>Intake Passivo ou Ativo:</strong> Entrada de ar fresco</li>
+            </ul>
+
+            <h4>Meio de Cultivo</h4>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Solo (Soil)</h4>
+                    <ul>
+                        <li>Mais perdoador para iniciantes</li>
+                        <li>Buffer natural de pH</li>
+                        <li>Sabor "terroso" preferido por alguns</li>
+                        <li>Orgânico ou emendado com perlita/vermiculita</li>
+                    </ul>
+                    <span class="difficulty difficulty-easy">Dificuldade: Fácil</span>
+                </div>
+                <div class="card">
+                    <h4>Coco Coir</h4>
+                    <ul>
+                        <li>Crescimento mais rápido que solo</li>
+                        <li>Excelente aeração de raízes</li>
+                        <li>Requer fertirrigação frequente</li>
+                        <li>pH 5.8-6.2</li>
+                    </ul>
+                    <span class="difficulty difficulty-medium">Dificuldade: Média</span>
+                </div>
+                <div class="card">
+                    <h4>Hidroponia</h4>
+                    <ul>
+                        <li>Crescimento mais rápido</li>
+                        <li>Colheitas maiores</li>
+                        <li>Controle preciso de nutrientes</li>
+                        <li>Menos perdoador de erros</li>
+                    </ul>
+                    <span class="difficulty difficulty-hard">Dificuldade: Difícil</span>
+                </div>
+            </div>
+
+            <h3>Escolhendo Sua Primeira Genética</h3>
+
+            <h4>Autoflowering vs Fotoperiódica</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Autoflowering</th>
+                        <th>Fotoperiódica</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Tempo Total</strong></td>
+                        <td>8-12 semanas</td>
+                        <td>3-6 meses</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ciclo de Luz</strong></td>
+                        <td>18-20 horas (consistente)</td>
+                        <td>18/6 veg → 12/12 flora</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tamanho</strong></td>
+                        <td>Pequeno-médio (60-100cm)</td>
+                        <td>Controlável (treino)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Rendimento</strong></td>
+                        <td>30-100g por planta</td>
+                        <td>100-500g+ por planta</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dificuldade</strong></td>
+                        <td>Fácil (menos estresse)</td>
+                        <td>Média (mais controle)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Strains Recomendadas para Iniciantes</h4>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Northern Lights</h4>
+                    <p><strong>Tipo:</strong> Indica dominante<br>
+                    <strong>THC:</strong> 16-21%<br>
+                    <strong>Floração:</strong> 45-50 dias<br>
+                    <strong>Efeito:</strong> Relaxante, sedativo</p>
+                    <span class="difficulty difficulty-easy">Muito Fácil</span>
+                </div>
+
+                <div class="card">
+                    <h4>Blue Dream</h4>
+                    <p><strong>Tipo:</strong> Hybrid (60S/40I)<br>
+                    <strong>THC:</strong> 17-24%<br>
+                    <strong>Floração:</strong> 60-70 dias<br>
+                    <strong>Efeito:</strong> Equilibrado, eufórico</p>
+                    <span class="difficulty difficulty-easy">Fácil</span>
+                </div>
+
+                <div class="card">
+                    <h4>White Widow</h4>
+                    <p><strong>Tipo:</strong> Hybrid equilibrado<br>
+                    <strong>THC:</strong> 18-25%<br>
+                    <strong>Floração:</strong> 55-60 dias<br>
+                    <strong>Efeito:</strong> Energético, criativo</p>
+                    <span class="difficulty difficulty-easy">Fácil</span>
+                </div>
+            </div>
+
+            <div class="alert alert-info">
+                <strong>💡 Dica para Iniciantes:</strong> Comece com uma strain indica-dominante ou auto-flowering. São mais perdoadoras e têm ciclos mais curtos, proporcionando feedback mais rápido para aprendizado.
+            </div>
+        </section>
+
+        <!-- Fundamentos do Cultivo -->
+        <section id="fundamentos">
+            <h2>📚 Fundamentos do Cultivo</h2>
+
+            <h3>Requisitos Ambientais</h3>
+
+            <h4>💡 Luz</h4>
+            <p>A luz é o fator mais importante para o crescimento da cannabis.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Estágio</th>
+                        <th>Fotoperiódica</th>
+                        <th>Auto-flowering</th>
+                        <th>Intensidade (PPFD)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Germinação</strong></td>
+                        <td>Não necessária</td>
+                        <td>Não necessária</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mudas</strong></td>
+                        <td>18/6 ou 24/0</td>
+                        <td>18/6 ou 20/4</td>
+                        <td>200-400 µmol/m²/s</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vegetativo</strong></td>
+                        <td>18/6 (recomendado)</td>
+                        <td>18/6 ou 20/4</td>
+                        <td>400-600 µmol/m²/s</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Floração</strong></td>
+                        <td>12/12 (estrito!)</td>
+                        <td>18/6 ou 20/4</td>
+                        <td>600-1000 µmol/m²/s</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-warning">
+                <strong>⚠️ Importante:</strong> Para plantas fotoperiódicas na floração, QUALQUER vazamento de luz durante o período escuro pode causar estresse e hermafroditismo. Use fita refletiva para selar todas as aberturas.
+            </div>
+
+            <h4>🌡️ Temperatura</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Estágio</th>
+                        <th>Luz Acesa</th>
+                        <th>Luz Apagada</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Mudas</strong></td>
+                        <td>20-25°C (68-77°F)</td>
+                        <td>18-22°C (64-72°F)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vegetativo</strong></td>
+                        <td>22-28°C (72-82°F)</td>
+                        <td>18-22°C (64-72°F)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Floração</strong></td>
+                        <td>20-26°C (68-79°F)</td>
+                        <td>18-22°C (64-72°F)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Temperatura Ideal:</strong> 24-27°C (75-80°F) durante o dia</p>
+            <p><strong>Variação Dia/Noite:</strong> 5-10°C de diferença é saudável e natural</p>
+
+            <h4>💧 Umidade Relativa (UR)</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Estágio</th>
+                        <th>Umidade Ideal</th>
+                        <th>Risco</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Germinação/Clones</strong></td>
+                        <td>70-80%</td>
+                        <td>Baixa UR = sementes não germinam</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mudas</strong></td>
+                        <td>65-75%</td>
+                        <td>Baixa UR = crescimento lento</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vegetativo</strong></td>
+                        <td>55-70%</td>
+                        <td>Alta UR = mofo nas folhas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Floração Inicial</strong></td>
+                        <td>50-60%</td>
+                        <td>Alta UR = mofo nos buds</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Floração Final</strong></td>
+                        <td>40-50%</td>
+                        <td>Alta UR = podridão (botrite)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-danger">
+                <strong>🚨 CRÍTICO:</strong> Umidade acima de 60% durante a floração avançada aumenta drasticamente o risco de mofo nos buds (botrite). Isso pode destruir colheitas inteiras.
+            </div>
+
+            <h4>📊 VPD (Déficit de Pressão de Vapor)</h4>
+            <p>VPD é a relação entre temperatura e umidade que otimiza a transpiração das plantas.</p>
+            <ul>
+                <li><strong>VPD Ideal - Vegetativo:</strong> 0.8-1.2 kPa</li>
+                <li><strong>VPD Ideal - Floração:</strong> 1.0-1.5 kPa</li>
+            </ul>
+            <p>Use calculadoras VPD online para determinar a combinação ideal de temperatura/umidade para seu estágio de crescimento.</p>
+
+            <h3>Água e Nutrientes</h3>
+
+            <h4>Qualidade da Água</h4>
+            <ul>
+                <li><strong>pH:</strong> Solo 6.0-7.0 | Hidro 5.5-6.5</li>
+                <li><strong>EC/PPM:</strong> Medida de sais dissolvidos (nutrientes + impurezas)</li>
+                <li><strong>Cloro:</strong> Deixe água da torneira descansar 24h ou use desclorante</li>
+                <li><strong>Temperatura:</strong> 18-22°C ideal (evite água gelada)</li>
+            </ul>
+
+            <div class="alert alert-info">
+                <strong>💡 Dica:</strong> Invista em um medidor de pH decente (R$ 80-150). É um dos investimentos mais importantes. pH incorreto causa "travamento de nutrientes" mesmo com fertilização adequada.
+            </div>
+
+            <h4>NPK - Macronutrientes Primários</h4>
+            <ul>
+                <li><strong>Nitrogênio (N):</strong> Crescimento vegetativo, folhas verdes
+                    <ul>
+                        <li>Alto no vegetativo, baixo na floração</li>
+                    </ul>
+                </li>
+                <li><strong>Fósforo (P):</strong> Desenvolvimento de raízes e flores
+                    <ul>
+                        <li>Aumentar na floração</li>
+                    </ul>
+                </li>
+                <li><strong>Potássio (K):</strong> Saúde geral, densidade dos buds
+                    <ul>
+                        <li>Importante em todos os estágios, crítico na floração</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h4>Proporções NPK por Estágio</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Estágio</th>
+                        <th>Proporção NPK</th>
+                        <th>Exemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Mudas</strong></td>
+                        <td>Baixo tudo</td>
+                        <td>1-1-1 (1/4 de força)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vegetativo</strong></td>
+                        <td>Alto N, médio PK</td>
+                        <td>3-1-2 ou 4-2-3</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Transição</strong></td>
+                        <td>Equilibrado</td>
+                        <td>2-2-2 ou 1-1-1</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Floração</strong></td>
+                        <td>Baixo N, alto PK</td>
+                        <td>1-3-2 ou 0-3-3</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Flush Final</strong></td>
+                        <td>Nenhum (água pura)</td>
+                        <td>0-0-0</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Micronutrientes Essenciais</h4>
+            <ul>
+                <li><strong>Cálcio (Ca):</strong> Estrutura celular</li>
+                <li><strong>Magnésio (Mg):</strong> Fotossíntese (clorofila)</li>
+                <li><strong>Ferro (Fe):</strong> Clorofila, respiração</li>
+                <li><strong>Enxofre (S):</strong> Produção de proteínas</li>
+            </ul>
+
+            <div class="alert alert-success">
+                <strong>💰 Cal-Mag:</strong> Suplemento de cálcio-magnésio é quase sempre necessário, especialmente em coco coir, água mole, ou sob LEDs. Adicione preventivamente.
+            </div>
+
+            <h4>Frequência de Rega</h4>
+            <ul>
+                <li><strong>Solo:</strong> Regar quando os primeiros 2-5cm estão secos (teste com o dedo)</li>
+                <li><strong>Frequência típica:</strong> A cada 2-4 dias (depende do tamanho da planta e vaso)</li>
+                <li><strong>Coco Coir:</strong> Mais frequente, diariamente ou a cada 2 dias</li>
+                <li><strong>Hidroponia:</strong> Sistema constante (DWC) ou fertirrigação programada</li>
+            </ul>
+
+            <p><strong>Regra de Ouro:</strong> Melhor errar por regar de menos do que por regar demais. Overwatering (excesso) é uma das causas mais comuns de problemas.</p>
+
+            <h3>Circulação de Ar</h3>
+            <ul>
+                <li><strong>Por quê?</strong> Fortalece caules, previne mofo, distribui CO2</li>
+                <li><strong>Como?</strong> Ventiladores oscilantes criando brisa suave (não ventania)</li>
+                <li><strong>Quantos?</strong> 2-3 ventiladores para cobertura completa</li>
+                <li><strong>Posicionamento:</strong> Acima e abaixo do dossel, não direcionados diretamente às plantas</li>
+            </ul>
+        </section>
+
+        <!-- Estágios de Crescimento -->
+        <section id="estagios">
+            <h2>🌿 Estágios de Crescimento</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>📍 Estágio 1: Germinação (1-7 dias)</h4>
+                    <p><strong>Objetivo:</strong> Fazer as sementes germinarem e produzirem radícula</p>
+
+                    <p><strong>Métodos de Germinação:</strong></p>
+                    <ul>
+                        <li><strong>Método do Papel Toalha:</strong>
+                            <ol>
+                                <li>Umedeça 2 folhas de papel toalha</li>
+                                <li>Coloque sementes entre as folhas</li>
+                                <li>Coloque em prato coberto por outro prato (escuro)</li>
+                                <li>Mantenha a 21-27°C</li>
+                                <li>Verifique diariamente, mantenha úmido</li>
+                                <li>Transplante quando radícula atingir 0.5-1cm</li>
+                            </ol>
+                        </li>
+                        <li><strong>Direto no Solo:</strong> Mais natural, evita estresse de transplante</li>
+                        <li><strong>Cubos de Germinação:</strong> (Jiffy pellets, Root Riot) Conveniente e limpo</li>
+                    </ul>
+
+                    <p><strong>Condições:</strong></p>
+                    <ul>
+                        <li>Temperatura: 21-27°C (70-80°F)</li>
+                        <li>Umidade: 70-90%</li>
+                        <li>Luz: Não necessária até brotar</li>
+                        <li>Escuridão: Ajuda a germinar mais rápido</li>
+                    </ul>
+
+                    <div class="alert alert-warning">
+                        <strong>⚠️ Cuidado:</strong> Não enterre sementes muito fundo (max 1cm). Sementes precisam de umidade constante mas não encharcadas.
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>🌱 Estágio 2: Mudas/Seedling (2-3 semanas)</h4>
+                    <p><strong>Características:</strong></p>
+                    <ul>
+                        <li>Primeiras folhas verdadeiras aparecem (serrilhadas)</li>
+                        <li>Desenvolve 3-5 lâminas por folha</li>
+                        <li>Sistema radicular se estabelece</li>
+                        <li>Crescimento lento e delicado</li>
+                    </ul>
+
+                    <p><strong>Cuidados:</strong></p>
+                    <ul>
+                        <li><strong>Luz:</strong> 18/6, intensidade suave (200-400 PPFD)</li>
+                        <li><strong>Distância da luz:</strong> 45-60cm (LED) para evitar queimar</li>
+                        <li><strong>Água:</strong> Leve, quando superfície seca (não encharcar!)</li>
+                        <li><strong>Nutrientes:</strong> Nenhum ou 1/4 de força (semanas 2-3)</li>
+                        <li><strong>Temperatura:</strong> 20-25°C</li>
+                        <li><strong>Umidade:</strong> 65-75%</li>
+                    </ul>
+
+                    <p><strong>Problemas Comuns:</strong></p>
+                    <ul>
+                        <li><strong>Estiolamento (stretching):</strong> Caule longo e fino = luz insuficiente</li>
+                        <li><strong>Damping off:</strong> Fungo que mata mudas (evite excesso de água)</li>
+                        <li><strong>Cotilédones amarelando:</strong> Normal após 7-10 dias</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>🌿 Estágio 3: Vegetativo (3-16 semanas)</h4>
+                    <p><strong>Duração:</strong></p>
+                    <ul>
+                        <li><strong>Fotoperiódicas:</strong> 4-8 semanas (você controla)</li>
+                        <li><strong>Auto-flowering:</strong> 2-4 semanas (genética controla)</li>
+                    </ul>
+
+                    <p><strong>Desenvolvimento:</strong></p>
+                    <ul>
+                        <li>Crescimento rápido vertical e horizontal</li>
+                        <li>Caules engrossam</li>
+                        <li>Ramificações laterais se desenvolvem</li>
+                        <li>Nós (pontos de crescimento) ficam mais próximos com boa luz</li>
+                    </ul>
+
+                    <p><strong>Cuidados:</strong></p>
+                    <ul>
+                        <li><strong>Luz:</strong> 18/6 (fotoperiódicas), 400-600 PPFD</li>
+                        <li><strong>Água:</strong> Quando primeiros 2-5cm secam (a cada 2-4 dias)</li>
+                        <li><strong>Nutrientes:</strong> Dose completa de vegetativo (alto N)</li>
+                        <li><strong>pH:</strong> 6.0-7.0 (solo), 5.8-6.2 (hidro)</li>
+                        <li><strong>Temperatura:</strong> 22-28°C</li>
+                        <li><strong>Umidade:</strong> 55-70%</li>
+                    </ul>
+
+                    <p><strong>Técnicas de Treino:</strong></p>
+                    <ul>
+                        <li><strong>LST (Low Stress Training):</strong> Amarrar galhos para criar dossel uniforme</li>
+                        <li><strong>Topping:</strong> Cortar ponta principal para criar 2 pontas (semana 3-5)</li>
+                        <li><strong>FIMing:</strong> Corte impreciso que cria 4+ pontas</li>
+                        <li><strong>Defoliação:</strong> Remover folhas grandes para melhorar penetração de luz</li>
+                    </ul>
+
+                    <p><strong>Transplante:</strong></p>
+                    <ul>
+                        <li>Mudas: Copo (0.5L) → Vaso pequeno (3-7L) na semana 2-3</li>
+                        <li>Vaso final: 11-20L para plantas médias, 30-50L+ para grandes</li>
+                        <li>Sinais para transplantar: Raízes saindo pelos furos, crescimento lento</li>
+                    </ul>
+
+                    <div class="alert alert-info">
+                        <strong>💡 Quando Florir?</strong> Fotoperiódicas podem vegetar indefinidamente. Floresça quando atingirem 50% da altura desejada final (dobram/triplicam na floração).
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>🌸 Estágio 4: Pré-Floração/Transição (1-2 semanas)</h4>
+                    <p><strong>Gatilho:</strong> Mudar luz para 12/12 (fotoperiódicas)</p>
+
+                    <p><strong>O Que Esperar:</strong></p>
+                    <ul>
+                        <li><strong>"The Stretch":</strong> Plantas crescem 1.5-3x em altura</li>
+                        <li><strong>Pistilos aparecem:</strong> Pelos brancos nos nós (fêmeas)</li>
+                        <li><strong>Sexagem:</strong> Identificar e remover machos imediatamente</li>
+                        <li><strong>Primeiros cálices:</strong> Sítios de buds começam a se formar</li>
+                    </ul>
+
+                    <p><strong>Identificando Sexo:</strong></p>
+                    <ul>
+                        <li><strong>Fêmeas:</strong> Pistilos (pelos) brancos em forma de "V" nos nós</li>
+                        <li><strong>Machos:</strong> Pequenas bolas (sacos de pólen) agrupadas</li>
+                        <li><strong>Hermafroditas:</strong> Ambos os órgãos sexuais (remover também)</li>
+                    </ul>
+
+                    <p><strong>Ajustes de Cuidados:</strong></p>
+                    <ul>
+                        <li>Começar a reduzir N gradualmente</li>
+                        <li>Aumentar P e K</li>
+                        <li>Últimos treinos/defoliação (não stresse após semana 2 de flora)</li>
+                        <li>Reduzir umidade para 50-60%</li>
+                    </ul>
+
+                    <div class="alert alert-danger">
+                        <strong>🚨 CRÍTICO:</strong> Durante 12/12, ZERO vazamento de luz no período escuro! Até luz de LED de equipamento pode estressar plantas e causar hermafroditismo.
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>🌺 Estágio 5: Floração (6-12 semanas)</h4>
+                    <p><strong>Duração por Tipo:</strong></p>
+                    <ul>
+                        <li><strong>Indica:</strong> 6-8 semanas</li>
+                        <li><strong>Híbrida:</strong> 8-10 semanas</li>
+                        <li><strong>Sativa:</strong> 10-14 semanas</li>
+                    </ul>
+
+                    <p><strong>Linha do Tempo da Floração:</strong></p>
+                    <ul>
+                        <li><strong>Semanas 1-3:</strong> "Stretch" continua, sítios de buds se formam</li>
+                        <li><strong>Semanas 3-5:</strong> Buds começam a engordar, produção de trichomas</li>
+                        <li><strong>Semanas 5-7:</strong> Engordamento máximo, aroma intensifica</li>
+                        <li><strong>Semanas 7-9+:</strong> Maturação final, trichomas mudam de cor</li>
+                        <li><strong>Últimas 1-2 semanas:</strong> Flush (apenas água)</li>
+                    </ul>
+
+                    <p><strong>Cuidados:</strong></p>
+                    <ul>
+                        <li><strong>Luz:</strong> 12/12 estrito, 600-1000 PPFD</li>
+                        <li><strong>Nutrientes:</strong> Floração (baixo N, alto PK)</li>
+                        <li><strong>Rega:</strong> Aumenta (mais consumo), a cada 1-3 dias</li>
+                        <li><strong>Temperatura:</strong> 20-26°C (ligeiramente mais fresco)</li>
+                        <li><strong>Umidade:</strong> 50-60% início, 40-50% final</li>
+                    </ul>
+
+                    <p><strong>Sinais de Maturação:</strong></p>
+                    <ul>
+                        <li><strong>Pistilos:</strong> 70-90% escurecidos e enrolados</li>
+                        <li><strong>Trichomas:</strong> CHAVE para timing perfeito
+                            <ul>
+                                <li>Transparentes = Muito cedo</li>
+                                <li>Leitosos/Opacos = Pico de THC</li>
+                                <li>Âmbar = THC → CBN (mais sedativo)</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <div class="alert alert-success">
+                        <strong>🎯 Momento Ideal de Colheita:</strong>
+                        <ul style="margin-top: 0.5rem;">
+                            <li>Efeito cerebral/energético: 10-20% âmbar</li>
+                            <li>Equilibrado: 20-30% âmbar</li>
+                            <li>Sedativo/corporal: 30-40% âmbar</li>
+                        </ul>
+                    </div>
+
+                    <p><strong>Flush Final:</strong></p>
+                    <p>1-2 semanas antes da colheita, pare de usar nutrientes e regue apenas com água pH ajustada. Isso força a planta a consumir nutrientes residuais, melhorando sabor e suavidade.</p>
+                </div>
+            </div>
+
+            <h3>Ferramentas para Avaliar Maturação</h3>
+            <ul>
+                <li><strong>Lupa de Joalheiro:</strong> 30-60x ampliação (R$ 20-50)</li>
+                <li><strong>Microscópio Digital USB:</strong> 200-1000x com fotos (R$ 50-150)</li>
+                <li><strong>Smartphone + Macro Lens:</strong> Alternativa conveniente</li>
+            </ul>
+        </section>
+
+        <!-- Problemas Comuns -->
+        <section id="problemas">
+            <h2>🔧 Solução de Problemas</h2>
+
+            <h3>Deficiências Nutricionais</h3>
+
+            <button class="collapsible">Deficiência de Nitrogênio (N)</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Folhas inferiores amarelam uniformemente</li>
+                    <li>Amarelamento progride para cima</li>
+                    <li>Crescimento lento</li>
+                    <li>Planta verde-clara geral</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Aumentar nutrientes vegetativos (alto N)</li>
+                    <li>Verificar pH (bloqueio de nutriente?)</li>
+                    <li>Resposta rápida (3-5 dias)</li>
+                </ul>
+                <p><strong>Prevenção:</strong> Alimentação regular no vegetativo</p>
+            </div>
+
+            <button class="collapsible">Deficiência de Fósforo (P)</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Folhas inferiores ficam azul-esverdeadas escuras</li>
+                    <li>Depois desenvolvem manchas roxas/bronzeadas</li>
+                    <li>Folhas caem facilmente</li>
+                    <li>Crescimento lento, especialmente na floração</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Adicionar nutriente de floração (alto P)</li>
+                    <li>Verificar pH (P bloqueia facilmente)</li>
+                    <li>Resposta mais lenta (1-2 semanas)</li>
+                </ul>
+            </div>
+
+            <button class="collapsible">Deficiência de Potássio (K)</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Pontas e bordas das folhas queimam (marrom)</li>
+                    <li>Manchas amarelas entre veias</li>
+                    <li>Afeta folhas médias primeiro</li>
+                    <li>Buds não engordam adequadamente</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Aumentar nutriente de floração (alto K)</li>
+                    <li>Verificar pH e EC</li>
+                    <li>Pode confundir com queimadura de nutrientes</li>
+                </ul>
+            </div>
+
+            <button class="collapsible">Deficiência de Cálcio (Ca)</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Novo crescimento retorcido/deformado</li>
+                    <li>Manchas marrons necróticas</li>
+                    <li>Pontas das folhas morrem</li>
+                    <li>Comum sob LEDs e em coco coir</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Adicionar suplemento Cal-Mag</li>
+                    <li>Ajustar pH (Ca absorve melhor em pH mais alto)</li>
+                    <li>Prevenir: Usar Cal-Mag desde o início em coco/LED</li>
+                </ul>
+            </div>
+
+            <button class="collapsible">Deficiência de Magnésio (Mg)</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Amarelamento entre veias (veias ficam verdes)</li>
+                    <li>Começa nas folhas inferiores</li>
+                    <li>Pode ter pontas enroladas para cima</li>
+                    <li>Muito comum</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Cal-Mag (contém magnésio)</li>
+                    <li>Sais de Epsom (MgSO4) - 1 colher de chá/galão como foliar</li>
+                    <li>Resposta relativamente rápida</li>
+                </ul>
+            </div>
+
+            <h3>Pragas</h3>
+
+            <button class="collapsible">Ácaros (Spider Mites)</button>
+            <div class="content-collapsible">
+                <p><strong>Identificação:</strong></p>
+                <ul>
+                    <li>Minúsculos pontos brancos/amarelos nas folhas</li>
+                    <li>Teias finas visíveis (casos graves)</li>
+                    <li>Ácaros visíveis com lupa (pontos móveis)</li>
+                    <li>Multiplicam-se rapidamente em clima quente/seco</li>
+                </ul>
+                <p><strong>Controle:</strong></p>
+                <ul>
+                    <li><strong>Óleo de Neem:</strong> Spray a cada 3-5 dias</li>
+                    <li><strong>Sabão inseticida:</strong> Mata por contato</li>
+                    <li><strong>Ácaros predadores:</strong> Controle biológico</li>
+                    <li><strong>Spray de água:</strong> Lavar folhas (inferior também)</li>
+                </ul>
+                <p><strong>Prevenção:</strong> Umidade 50%+, circulação de ar, quarentena de novas plantas</p>
+            </div>
+
+            <button class="collapsible">Fungus Gnats (Mosquitos do Solo)</button>
+            <div class="content-collapsible">
+                <p><strong>Identificação:</strong></p>
+                <ul>
+                    <li>Pequenas moscas pretas voando ao redor do solo</li>
+                    <li>Larvas no solo (pequenos vermes translúcidos)</li>
+                    <li>Podem danificar raízes se infestação grave</li>
+                </ul>
+                <p><strong>Controle:</strong></p>
+                <ul>
+                    <li><strong>Deixar solo secar:</strong> Mata larvas</li>
+                    <li><strong>Armadilhas amarelas adesivas:</strong> Capturam adultos</li>
+                    <li><strong>BTI (Bacillus thuringiensis):</strong> Mata larvas, seguro</li>
+                    <li><strong>Camada de areia:</strong> 1-2cm no topo do solo</li>
+                </ul>
+                <p><strong>Prevenção:</strong> Não regar em excesso</p>
+            </div>
+
+            <button class="collapsible">Pulgões (Aphids)</button>
+            <div class="content-collapsible">
+                <p><strong>Identificação:</strong></p>
+                <ul>
+                    <li>Pequenos insetos verdes/amarelos em aglomerados</li>
+                    <li>Preferem novo crescimento</li>
+                    <li>Deixam resíduo pegajoso (honeydew)</li>
+                    <li>Podem transmitir vírus</li>
+                </ul>
+                <p><strong>Controle:</strong></p>
+                <ul>
+                    <li><strong>Sabão inseticida:</strong> Efetivo</li>
+                    <li><strong>Óleo de Neem:</strong> Previne novas infestações</li>
+                    <li><strong>Joaninhas:</strong> Predador natural excelente</li>
+                    <li><strong>Spray de alho:</strong> Repelente natural</li>
+                </ul>
+            </div>
+
+            <h3>Doenças</h3>
+
+            <button class="collapsible">Oídio (Powdery Mildew)</button>
+            <div class="content-collapsible">
+                <p><strong>Identificação:</strong></p>
+                <ul>
+                    <li>Manchas brancas pulverulentas nas folhas</li>
+                    <li>Parece talco ou farinha</li>
+                    <li>Espalha-se rapidamente</li>
+                    <li>Comum em alta umidade, baixa circulação</li>
+                </ul>
+                <p><strong>Tratamento:</strong></p>
+                <ul>
+                    <li><strong>Remover folhas afetadas:</strong> Descartar fora da grow</li>
+                    <li><strong>Bicarbonato de potássio:</strong> Spray (1 colher/L água)</li>
+                    <li><strong>Reduzir umidade:</strong> Abaixo de 55%</li>
+                    <li><strong>Aumentar circulação:</strong> Mais ventiladores</li>
+                </ul>
+                <p><strong>Prevenção:</strong> Umidade controlada, boa ventilação, evitar molhar folhas</p>
+            </div>
+
+            <button class="collapsible">Podridão de Buds (Botrytis/Bud Rot)</button>
+            <div class="content-collapsible">
+                <p><strong>Identificação:</strong></p>
+                <ul>
+                    <li>Mofo cinza/marrom DENTRO dos buds</li>
+                    <li>Buds ficam moles e descolorem</li>
+                    <li>Altamente contagioso</li>
+                    <li>Pode arruinar colheita inteira</li>
+                </ul>
+                <p><strong>Tratamento:</strong></p>
+                <ul>
+                    <li><strong>Remover imediatamente:</strong> Bud inteiro + área ao redor</li>
+                    <li><strong>Isolar em saco plástico:</strong> Antes de remover da grow</li>
+                    <li><strong>Reduzir umidade drasticamente:</strong> 40-45%</li>
+                    <li><strong>Aumentar circulação:</strong> Especialmente no dossel</li>
+                </ul>
+                <div class="alert alert-danger" style="margin-top: 1rem;">
+                    <strong>🚨 PERIGO:</strong> Fumar buds com botrite pode causar problemas respiratórios graves. Descarte qualquer bud afetado, sem exceções.
+                </div>
+                <p><strong>Prevenção:</strong> Umidade 40-50% na floração, circulação excelente, defoliação</p>
+            </div>
+
+            <button class="collapsible">Podridão de Raízes (Root Rot)</button>
+            <div class="content-collapsible">
+                <p><strong>Identificação:</strong></p>
+                <ul>
+                    <li>Planta murcha mesmo com solo úmido</li>
+                    <li>Raízes marrons, viscosas, com cheiro ruim</li>
+                    <li>Raízes saudáveis são brancas/creme</li>
+                    <li>Comum em overwatering</li>
+                </ul>
+                <p><strong>Tratamento:</strong></p>
+                <ul>
+                    <li><strong>Melhorar drenagem:</strong> Adicionar perlita</li>
+                    <li><strong>Reduzir rega:</strong> Deixar secar mais entre regas</li>
+                    <li><strong>Peróxido de hidrogênio:</strong> H2O2 3% diluído em água (mata patógenos)</li>
+                    <li><strong>Bactérias benéficas:</strong> Hidroguard, Great White</li>
+                </ul>
+                <p><strong>Prevenção:</strong> Não regar em excesso, boa drenagem, oxigenação de raízes</p>
+            </div>
+
+            <h3>Estresse Ambiental</h3>
+
+            <button class="collapsible">Queimadura de Luz</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Amarelamento/branqueamento das folhas do topo</li>
+                    <li>Apenas em folhas próximas à luz</li>
+                    <li>Pontas das folhas podem enrolar para cima</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Aumentar distância luz-planta</li>
+                    <li>Reduzir intensidade (se dimmer disponível)</li>
+                    <li>Dano não é reversível mas não progride após correção</li>
+                </ul>
+            </div>
+
+            <button class="collapsible">Estresse por Calor</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Folhas enrolam para cima ("taco")</li>
+                    <li>Bordas marrons</li>
+                    <li>Crescimento lento</li>
+                    <li>Sintomas pioram próximo ao topo</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Melhorar ventilação/exaustão</li>
+                    <li>Ar condicionado (se possível)</li>
+                    <li>Aumentar distância da luz</li>
+                    <li>Crescer em horários mais frescos</li>
+                </ul>
+            </div>
+
+            <button class="collapsible">Overwatering (Excesso de Água)</button>
+            <div class="content-collapsible">
+                <p><strong>Sintomas:</strong></p>
+                <ul>
+                    <li>Folhas murchas e caídas (apesar de solo úmido)</li>
+                    <li>Folhas amareladas</li>
+                    <li>Crescimento lento</li>
+                    <li>Pode levar a podridão de raízes</li>
+                </ul>
+                <p><strong>Solução:</strong></p>
+                <ul>
+                    <li>Deixar solo secar completamente</li>
+                    <li>Melhorar drenagem (adicionar perlita)</li>
+                    <li>Usar vasos com furos adequados</li>
+                    <li>Ajustar frequência de rega</li>
+                </ul>
+                <p><strong>Diferença de Underwatering:</strong> Overwatering = folhas murchas mas firmes; Underwatering = folhas secas, crocantes, enroladas</p>
+            </div>
+        </section>
+
+        <!-- Colheita e Cura -->
+        <section id="colheita">
+            <h2>✂️ Colheita & Cura</h2>
+
+            <h3>Determinando o Momento da Colheita</h3>
+
+            <div class="alert alert-success">
+                <strong>🔬 Método Mais Preciso: Inspeção de Trichomas</strong>
+                <p style="margin-top: 0.5rem;">Use uma lupa de joalheiro (30-60x) ou microscópio digital para examinar os trichomas (glândulas resinosas):</p>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cor dos Trichomas</th>
+                        <th>Maturação</th>
+                        <th>Efeito</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Transparentes/Claros</strong></td>
+                        <td>Imaturo</td>
+                        <td>Muito cedo - baixa potência</td>
+                    </tr>
+                    <tr>
+                        <td><strong>70-90% Leitoso/Opaco</strong></td>
+                        <td>Pico de THC</td>
+                        <td>Energético, cerebral, criativo</td>
+                    </tr>
+                    <tr>
+                        <td><strong>50% Leitoso / 50% Âmbar</strong></td>
+                        <td>Equilibrado</td>
+                        <td>Balanceado cerebral + corporal</td>
+                    </tr>
+                    <tr>
+                        <td><strong>70%+ Âmbar</strong></td>
+                        <td>Alto CBN</td>
+                        <td>Sedativo, corporal, "couch-lock"</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Método Secundário: Pistilos</strong></p>
+            <ul>
+                <li>70-90% dos pistilos escurecidos e enrolados = janela de colheita</li>
+                <li>Menos preciso que trichomas</li>
+                <li>Use em conjunto com inspeção de trichomas</li>
+            </ul>
+
+            <h3>Pré-Colheita (48-72 horas antes)</h3>
+
+            <ul>
+                <li><strong>Flush Final:</strong> 1-2 semanas apenas com água (remove nutrientes residuais)
+                    <ul>
+                        <li>Melhora sabor (menos químico)</li>
+                        <li>Cinzas mais brancas (indica boa flush)</li>
+                    </ul>
+                </li>
+                <li><strong>Escuridão Prolongada:</strong> 24-48h de escuro (opcional, debatido)
+                    <ul>
+                        <li>Teoria: Aumenta produção de trichomas</li>
+                        <li>Evidência científica limitada</li>
+                    </ul>
+                </li>
+                <li><strong>Parar Rega:</strong> 1-2 dias antes facilita secagem</li>
+            </ul>
+
+            <h3>Processo de Colheita</h3>
+
+            <h4>Preparação</h4>
+            <ul>
+                <li><strong>Ferramentas:</strong> Tesoura de poda afiada, luvas de nitrila, álcool isopropílico</li>
+                <li><strong>Timing:</strong> Colher pela manhã, após período escuro (pico de terpenos/resina)</li>
+                <li><strong>Área limpa:</strong> Higienizada para prevenir contaminação</li>
+            </ul>
+
+            <h4>Corte</h4>
+            <ul>
+                <li><strong>Planta inteira:</strong> Cortar na base, pendurar inteira (secagem mais lenta = melhor)</li>
+                <li><strong>Por galhos:</strong> Cortar galhos individualmente (mais prático, secagem média)</li>
+                <li><strong>Por buds:</strong> Cortar buds individuais (secagem mais rápida, menos ideal)</li>
+            </ul>
+
+            <h4>Trim (Manicure)</h4>
+            <p>Você pode fazer <strong>wet trim</strong> (antes de secar) ou <strong>dry trim</strong> (após secar):</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Método</th>
+                        <th>Vantagens</th>
+                        <th>Desvantagens</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Wet Trim</strong></td>
+                        <td>
+                            • Mais fácil de cortar<br>
+                            • Secagem mais rápida<br>
+                            • Menos bagunça
+                        </td>
+                        <td>
+                            • Secagem rápida pode afetar sabor<br>
+                            • Perde alguma potência<br>
+                            • Buds menos protegidos
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dry Trim</strong></td>
+                        <td>
+                            • Secagem mais lenta = melhor sabor<br>
+                            • Folhas protegem trichomas<br>
+                            • Retenção de terpenos<br>
+                            • Método preferido
+                        </td>
+                        <td>
+                            • Mais difícil de cortar<br>
+                            • Mais trabalhoso<br>
+                            • Mais bagunçado
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-info">
+                <strong>💡 Recomendação:</strong> Dry trim para qualidade máxima. Remova apenas folhas grandes (fan leaves) no wet trim, deixe "sugar leaves" para proteger buds durante secagem.
+            </div>
+
+            <h3>Secagem (7-14 dias)</h3>
+
+            <h4>Condições Ideais</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Parâmetro</th>
+                        <th>Faixa Ideal</th>
+                        <th>Crítico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Temperatura</strong></td>
+                        <td>15-21°C (60-70°F)</td>
+                        <td>18°C é perfeito</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Umidade</strong></td>
+                        <td>45-55% RH</td>
+                        <td>50% RH é ideal</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Luz</strong></td>
+                        <td>Escuridão completa</td>
+                        <td>Luz degrada THC</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Circulação</strong></td>
+                        <td>Suave, não direta</td>
+                        <td>Previne mofo</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Duração</strong></td>
+                        <td>7-14 dias</td>
+                        <td>Mais lento = melhor</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Setup de Secagem</h4>
+            <ul>
+                <li><strong>Grow tent:</strong> Reutilize seu tent com controles de clima</li>
+                <li><strong>Varal ou cabides:</strong> Pendure galhos ou planta inteira de cabeça para baixo</li>
+                <li><strong>Racks de secagem:</strong> Alternativa para espaços menores</li>
+                <li><strong>Espaçamento:</strong> Buds não devem se tocar (previne mofo)</li>
+                <li><strong>Ventilador:</strong> Circulação suave, não direcionada aos buds</li>
+            </ul>
+
+            <h4>Testando se Está Seco</h4>
+            <ul>
+                <li><strong>Teste do caule:</strong> Caules pequenos devem QUEBRAR (estalar), não dobrar</li>
+                <li><strong>Textura externa:</strong> Buds devem estar secos ao toque externo</li>
+                <li><strong>Interior ainda úmido:</strong> Interior dos buds ainda tem umidade (vai para cura)</li>
+                <li><strong>Timing típico:</strong> 10-14 dias para secagem ideal</li>
+            </ul>
+
+            <div class="alert alert-warning">
+                <strong>⚠️ Evite Secar Muito Rápido:</strong> Secagem rápida (3-5 dias) resulta em buds ásperos com cheiro de feno. Se ambiente está muito seco, use umidificador ou seque em espaço menor.
+            </div>
+
+            <h3>Cura (2-8+ semanas)</h3>
+
+            <p>A cura é o processo mais importante para qualidade final. Cannabis bem curada tem:</p>
+            <ul>
+                <li>Sabor e aroma superiores</li>
+                <li>Fumaça mais suave</li>
+                <li>Potência percebida maior</li>
+                <li>Sem cheiro de "feno" ou "grama"</li>
+            </ul>
+
+            <h4>Processo de Cura - Semana 1</h4>
+            <ol>
+                <li><strong>Após secagem:</strong> Fazer trim final se fez dry trim</li>
+                <li><strong>Potes de vidro:</strong> Usar potes de vidro (Mason jars) com tampa de metal</li>
+                <li><strong>Encher 70-80%:</strong> Não comprimir, deixar espaço para ar</li>
+                <li><strong>Adicionar hygrômetro:</strong> Mini hygrômetro digital em cada pote (R$ 10-20)</li>
+                <li><strong>Fechar potes:</strong> Armazenar em local fresco e escuro</li>
+                <li><strong>Burping (eructação):</strong> Abrir potes 2-3x ao dia por 10-15 minutos cada
+                    <ul>
+                        <li>Permite escape de umidade e entrada de ar fresco</li>
+                        <li>Previne mofo</li>
+                        <li>Permite continuação do processo de cura</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>Monitorando Umidade no Pote</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Leitura RH</th>
+                        <th>Status</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>70%+</strong></td>
+                        <td>Muito úmido - risco de mofo</td>
+                        <td>Retirar buds, secar mais 12-24h</td>
+                    </tr>
+                    <tr>
+                        <td><strong>65-69%</strong></td>
+                        <td>Ligeiramente úmido</td>
+                        <td>Burping 3x/dia, deixar aberto 30min</td>
+                    </tr>
+                    <tr>
+                        <td><strong>60-65%</strong></td>
+                        <td>IDEAL - cura perfeita</td>
+                        <td>Continuar burping 2x/dia</td>
+                    </tr>
+                    <tr>
+                        <td><strong>55-59%</strong></td>
+                        <td>Aceitável mas seco</td>
+                        <td>Burping 1x/dia, considerar Boveda</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Abaixo 55%</strong></td>
+                        <td>Muito seco - cura limitada</td>
+                        <td>Adicionar Boveda 62%, burping mínimo</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Processo de Cura - Semanas 2-4</h4>
+            <ul>
+                <li><strong>Reduzir burping:</strong> A cada 2-3 dias por 5-10 minutos</li>
+                <li><strong>Checar mofo:</strong> Cheiro de amônia = mofo, descartar imediatamente</li>
+                <li><strong>Boveda packs:</strong> Adicionar Boveda 62% RH para manter umidade estável
+                    <ul>
+                        <li>Elimina necessidade de burping frequente</li>
+                        <li>Mantém 62% RH automaticamente (osmose)</li>
+                        <li>Dura 2-4 meses</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h4>Processo de Cura - Semanas 4+</h4>
+            <ul>
+                <li><strong>Cura mínima:</strong> 2-3 semanas (aceitável)</li>
+                <li><strong>Cura boa:</strong> 4-6 semanas (recomendado)</li>
+                <li><strong>Cura premium:</strong> 2-3 meses (excelente)</li>
+                <li><strong>Cura longa:</strong> 6+ meses (gourmet, sabor supremo)</li>
+            </ul>
+
+            <p><strong>Durante cura longa:</strong></p>
+            <ul>
+                <li>Burping semanal ou usar Boveda</li>
+                <li>Armazenar em local fresco (15-21°C) e escuro</li>
+                <li>Evitar abrir potes desnecessariamente</li>
+            </ul>
+
+            <div class="alert alert-success">
+                <strong>🏆 Dica Pro:</strong> Reserve alguns buds para cura longa (3-6 meses). A diferença de sabor e suavidade é notável. Cannabis curada adequadamente é uma experiência completamente diferente.
+            </div>
+
+            <h3>Armazenamento de Longo Prazo</h3>
+
+            <ul>
+                <li><strong>Potes de vidro:</strong> Melhor opção (não reativos)</li>
+                <li><strong>Boveda packs:</strong> Mantém umidade ideal (62% RH)</li>
+                <li><strong>Local fresco:</strong> 15-21°C ideal</li>
+                <li><strong>Escuridão:</strong> Luz degrada cannabinoides</li>
+                <li><strong>Longe de calor:</strong> Calor acelera degradação</li>
+                <li><strong>Hermeticamente fechado:</strong> Oxigênio degrada THC ao longo do tempo</li>
+            </ul>
+
+            <p><strong>Vida útil:</strong></p>
+            <ul>
+                <li>Com condições ideais: 1-2 anos (potência mantida)</li>
+                <li>Condições subótimas: 6-12 meses</li>
+                <li>Armazenamento ruim: 3-6 meses (perda significativa)</li>
+            </ul>
+
+            <h3>Salvando o Trim</h3>
+
+            <p>Folhas de açúcar (sugar leaves) removidas durante trim contêm trichomas. Não jogue fora!</p>
+
+            <p><strong>Usos para trim:</strong></p>
+            <ul>
+                <li><strong>Manteiga/óleo infundido:</strong> Para comestíveis</li>
+                <li><strong>Haxixe:</strong> Dry sift, bubble hash, rosin</li>
+                <li><strong>Tinturas:</strong> Extração com álcool</li>
+                <li><strong>Compostagem:</strong> Nutrientes de volta ao solo</li>
+            </ul>
+
+            <p><strong>Armazenamento de trim:</strong></p>
+            <ul>
+                <li>Congelar imediatamente em bags de freezer</li>
+                <li>Vácuo se possível</li>
+                <li>Etiqueta com strain e data</li>
+                <li>Mantém por 6-12 meses congelado</li>
+            </ul>
+        </section>
+
+        <!-- Glossário -->
+        <section id="glossario">
+            <h2>📖 Glossário</h2>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Auto-flowering</h4>
+                    <p>Plantas que florescem baseadas em idade (não fotoperiodo). Ciclo total 8-12 semanas.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Boveda</h4>
+                    <p>Pacotes de controle de umidade bidirecional para cura (tipicamente 62% RH).</p>
+                </div>
+
+                <div class="card">
+                    <h4>BTI</h4>
+                    <p>Bacillus thuringiensis israelensis - bacteria que mata larvas de fungus gnats.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Bud</h4>
+                    <p>Flor/coração da planta fêmea, parte colhida e consumida.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Burping</h4>
+                    <p>Abrir potes durante cura para trocar ar e liberar umidade.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Cal-Mag</h4>
+                    <p>Suplemento de cálcio e magnésio, essencial para coco coir e LEDs.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Coco Coir</h4>
+                    <p>Meio de cultivo feito de fibra de coco, excelente aeração.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Defoliação</h4>
+                    <p>Remoção estratégica de folhas para melhorar penetração de luz.</p>
+                </div>
+
+                <div class="card">
+                    <h4>DWC</h4>
+                    <p>Deep Water Culture - sistema hidropônico com raízes submersas.</p>
+                </div>
+
+                <div class="card">
+                    <h4>EC</h4>
+                    <p>Electrical Conductivity - mede concentração total de sais (nutrientes).</p>
+                </div>
+
+                <div class="card">
+                    <h4>Feminizada</h4>
+                    <p>Sementes geneticamente femininas (99%+ chance de fêmea).</p>
+                </div>
+
+                <div class="card">
+                    <h4>FIMing</h4>
+                    <p>"Fuck I Missed" - técnica de poda que cria múltiplas colas.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Flush</h4>
+                    <p>Regar apenas com água (sem nutrientes) para remover sais residuais.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Fotoperiódica</h4>
+                    <p>Plantas que florescem baseadas em horas de luz (12/12).</p>
+                </div>
+
+                <div class="card">
+                    <h4>Hermafrodita</h4>
+                    <p>Planta com órgãos sexuais masculinos e femininos (indesejada).</p>
+                </div>
+
+                <div class="card">
+                    <h4>HPS</h4>
+                    <p>High Pressure Sodium - luz amarela, boa para floração.</p>
+                </div>
+
+                <div class="card">
+                    <h4>LST</h4>
+                    <p>Low Stress Training - dobrar/amarrar galhos para distribuir luz.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Nó</h4>
+                    <p>Ponto no caule onde folhas/galhos crescem.</p>
+                </div>
+
+                <div class="card">
+                    <h4>NPK</h4>
+                    <p>Nitrogênio-Fósforo-Potássio, os 3 macronutrientes primários.</p>
+                </div>
+
+                <div class="card">
+                    <h4>pH</h4>
+                    <p>Medida de acidez/alcalinidade. Solo: 6-7, Hidro: 5.5-6.5.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Pistilo</h4>
+                    <p>Pelos brancos/laranja nos buds (órgão reprodutivo feminino).</p>
+                </div>
+
+                <div class="card">
+                    <h4>PPM</h4>
+                    <p>Parts Per Million - outra forma de medir concentração de nutrientes.</p>
+                </div>
+
+                <div class="card">
+                    <h4>PPFD</h4>
+                    <p>Photosynthetic Photon Flux Density - medida de intensidade de luz.</p>
+                </div>
+
+                <div class="card">
+                    <h4>RH</h4>
+                    <p>Relative Humidity - umidade relativa do ar (%).</p>
+                </div>
+
+                <div class="card">
+                    <h4>ScrOG</h4>
+                    <p>Screen of Green - rede horizontal para treinar plantas.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Stretch</h4>
+                    <p>Crescimento vertical rápido no início da floração.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Topping</h4>
+                    <p>Cortar o topo principal para criar 2 colas principais.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Trichoma</h4>
+                    <p>Glândulas resinosas que produzem cannabinoides e terpenos.</p>
+                </div>
+
+                <div class="card">
+                    <h4>VPD</h4>
+                    <p>Vapor Pressure Deficit - relação temp/umidade que otimiza transpiração.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recursos Finais -->
+        <section>
+            <h2>📚 Recursos e Suporte</h2>
+
+            <h3>Comunidades Online (Brasil)</h3>
+            <ul>
+                <li><strong>Growroom:</strong> Maior fórum brasileiro de cultivo</li>
+                <li><strong>Associações de Pacientes:</strong> AMA-ME, CANNAB, Cultive, Apepi</li>
+                <li><strong>Grupos no Telegram:</strong> Vários grupos de suporte ao cultivador</li>
+            </ul>
+
+            <h3>Recursos Legais</h3>
+            <ul>
+                <li><strong>ANVISA:</strong> Informações sobre autorização sanitária</li>
+                <li><strong>Defensoria Pública:</strong> Orientação jurídica gratuita</li>
+                <li><strong>Advogados Especializados:</strong> Consulte profissionais em direito canábico</li>
+            </ul>
+
+            <h3>Onde Comprar Equipamentos (Brasil)</h3>
+            <ul>
+                <li>Grow shops especializados (principais capitais)</li>
+                <li>Lojas online nacionais</li>
+                <li>Importação (cuidado com custos/prazos)</li>
+            </ul>
+
+            <div class="alert alert-info">
+                <strong>💡 Dica Final:</strong> Comece pequeno, aprenda com cada cultivo, e seja paciente. Cannabis é uma planta resistente mas recompensa cuidado e atenção. Mantenha registros detalhados - você aprenderá muito revisando cultivos anteriores.
+            </div>
+
+            <h3>Checklist de Segurança</h3>
+            <ul>
+                <li>✅ Documentação legal atualizada e acessível</li>
+                <li>✅ Instalação elétrica segura e adequada</li>
+                <li>✅ Controle de odor efetivo (filtro de carvão)</li>
+                <li>✅ Área de cultivo trancada/segura</li>
+                <li>✅ Extingtor de incêndio acessível</li>
+                <li>✅ Respeito aos limites legais de plantas/peso</li>
+                <li>✅ Privacidade mantida (vizinhos, visitantes)</li>
+                <li>✅ Produtos químicos armazenados com segurança</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Guia Completo de Cultivo Legal de Cannabis</p>
+        <p>Este guia é exclusivamente educacional e destinado a cultivadores autorizados legalmente.</p>
+        <p><strong>Cultive com responsabilidade. Respeite as leis. Priorize segurança.</strong></p>
+    </footer>
+
+    <script>
+        // Collapsible sections
+        var coll = document.getElementsByClassName("collapsible");
+        for (var i = 0; i < coll.length; i++) {
+            coll[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                }
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
